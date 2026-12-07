@@ -23,8 +23,13 @@ jobs:
         uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           version: "0.13.12"
+      - name: Set up Aikido Safe Chain
+        run: bash .github/scripts/setup-safe-chain.sh uv
       - name: Install test dependencies
-        run: uv sync --locked --all-groups
+        run: |
+          test "$(command -v safe-chain)" = "$HOME/.safe-chain/bin/safe-chain"
+          test "$(command -v uv)" = "$HOME/.safe-chain/shims/uv"
+          uv sync --locked --all-groups
       - name: Lint
         run: uv run --locked ruff check custom_components/moonside scripts tests
       - name: Check formatting
