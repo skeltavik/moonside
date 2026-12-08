@@ -3,7 +3,10 @@
 - Use `uv` for Python dependency and test workflows.
 - Do not install into the system Python environment.
 - Use the repo-local virtual environment at `.venv` when needed.
-- Python 3.14 is the supported development and CI runtime.
+- Python 3.14 is the supported development and CI runtime. Both workflows use
+  `.python-version`; `python scripts/check_runtime.py` checks the interpreter,
+  project metadata and lockfile before dependencies are installed. Renovate
+  runtime upgrades must stay on 3.14 until Home Assistant compatibility is verified.
 - Install and lock development dependencies with `uv sync --locked --all-groups`.
 - Run lint with `uv run --locked ruff check custom_components/moonside scripts tests`.
 - Check formatting before pushing with `uv run --locked ruff format --check custom_components/moonside scripts tests`.
