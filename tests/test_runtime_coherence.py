@@ -87,7 +87,9 @@ class TestRuntimeCoherence(unittest.TestCase):
         ):
             with self.subTest(replacement=replacement), self.assertRaises(ValueError):
                 check_workflow(
-                    workflow.replace("python-version-file: .python-version", replacement)
+                    workflow.replace(
+                        "python-version-file: .python-version", replacement
+                    )
                 )
 
     def test_renovate_runtime_rules(self):
