@@ -63,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: HACS validation
-        uses: docker://ghcr.io/hacs/action@sha256:cd00fe11ceb74bd469c8511c32d37020c6bb42542d42d37a75be0878c28912a1
+        uses: docker://ghcr.io/hacs/action@sha256:122c0d191a82d1f0135ed2b70966ede31aaa2801cf32e9424d1957e6fb4370a6
         env:
           INPUT_CATEGORY: integration
           INPUT_IGNORE: ''
