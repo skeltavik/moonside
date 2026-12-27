@@ -18,33 +18,33 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-  "aiousbwatcher>=1.1.1",
-  "bandit>=1.9.2",
-  "bleak>=0.22.3",
-  "bleak-retry-connector>=3.5.0",
-  "homeassistant>=2026.10.0",
-  "pip-audit>=2.9.0",
-  "pyserial>=3.5",
-  "pytest>=9.0.3",
-  "pytest-asyncio>=1.4.0",
-  "pytest-cov>=7.0.0",
-  "pytest-homeassistant-custom-component>=0.13.371",
-  "ruff>=0.8.0",
-  "serialx>=1.11.0",
-  "voluptuous>=0.13.0",
+  "aiousbwatcher==1.1.2",
+  "bandit==1.9.4",
+  "bleak==3.1.0",
+  "bleak-retry-connector==4.7.1",
+  "homeassistant==2026.10.4",
+  "pip-audit==2.10.1",
+  "pyserial==3.5",
+  "pytest==9.0.3",
+  "pytest-asyncio==1.4.0",
+  "pytest-cov==7.1.0",
+  "pytest-homeassistant-custom-component==0.13.375",
+  "ruff==0.17.8",
+  "serialx==1.15.1",
+  "voluptuous==0.16.0",
 ]
 
 [tool.uv]
 package = false
 override-dependencies = [
-  "filelock>=4.2.1",
-  "msgpack>=1.2.3",
-  "multidict>=6.9.1",
-  "pillow>=13.0.0",
-  "pip>=26.2.2",
-  "PyJWT>=2.15.0",
-  "urllib3>=2.8.0",
-  "uv>=0.13.4",
+  "filelock==4.7.0",
+  "msgpack==1.2.4",
+  "multidict==6.9.1",
+  "pillow==13.0.0",
+  "pip==26.3.1",
+  "PyJWT==2.15.1",
+  "urllib3==2.8.1",
+  "uv==0.14.0",
 ]
 
 [tool.pytest.ini_options]
